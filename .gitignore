@@ -26,3 +26,6 @@ dist/
 *.so
 *.dylib
 *.exe
+
+# Local agent instructions
+AGENTS.md
